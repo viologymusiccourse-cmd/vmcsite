@@ -9,7 +9,7 @@ export const SITE = {
   email: "viologymusiccourse@gmail.com",
   instagram: "viologymusiccourse",
   instagramUrl: "https://www.instagram.com/viologymusiccourse/",
-  address: "Cihanjuang Rahayu, Kec. Parongpong, Kabupaten Bandung Barat, Jawa Barat 40559",
+  address: "Jl. Goshen Permai No. 26, Cihanjuang Rahayu, Kec. Parongpong, Kabupaten Bandung Barat, Jawa Barat 40559",
   mapsUrl: "https://maps.app.goo.gl/DxxG8jfVNE735czx5",
   mapsEmbed: "https://www.google.com/maps?q=-6.8068712,107.5797228&z=17&output=embed",
   year: new Date().getFullYear(),
