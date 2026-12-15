@@ -295,7 +295,7 @@ blockquote cite { display: block; margin-top: 20px; font-family: var(--font-body
 .wa-float svg { width: 30px; height: 30px; fill: #fff; }
 
 /* Reveal animation */
-.reveal { opacity: 0; transform: translateY(40px); transition: opacity .9s ease, transform .9s ease; }
+.reveal { opacity: 0; transform: translateY(32px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- Responsive ---------- */

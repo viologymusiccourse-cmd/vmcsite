@@ -85,19 +85,16 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     return () => document.body.classList.remove("no-scroll");
   }, [menuOpen]);
 
-  // Close menu on route change & re-trigger scroll reveal observer
+  // Close menu on route change & re-trigger scroll reveal observer (both directions)
   useEffect(() => {
     setMenuOpen(false);
     const els = document.querySelectorAll(".reveal");
     const io = new IntersectionObserver(
       (entries) =>
         entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add("in");
-            io.unobserve(e.target);
-          }
+          e.target.classList.toggle("in", e.isIntersecting);
         }),
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
